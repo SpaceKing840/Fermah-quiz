@@ -125,10 +125,8 @@ function showResult() {
   const highScore = percentage >= 75;
   resultMsg.innerText = highScore
     ? "You did well!"
-    : "Let's try again to get your Zero-Knowledge up.";
-  resultImage.src = highScore
-    ? "assets/certificate-high.png"
-    : "assets/certificate-low.png";
+    : "Let's try again to get your ZK Knowledge up.";
+  resultImage.src = highScore ? "assets/good-job.png" : "assets/try-again.png";
 
   // Twitter share
   const tweetText = `I scored ${percentage}% in the Fermah ZK Quiz 🛡️
